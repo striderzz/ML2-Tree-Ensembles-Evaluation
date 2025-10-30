@@ -1,0 +1,5 @@
+model,test_accuracy
+HistGradientBoosting,0.9834
+RandomForest,0.9712
+Bagging(DecisionTree),0.9574
+DecisionTree,0.8869

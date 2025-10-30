@@ -1,0 +1,16 @@
+dataset,best_params,valid_f1_macro,test_accuracy,test_f1_macro,configs_tried,tune_seconds
+c1000_d100,"{""criterion"": ""gini"", ""splitter"": ""random"", ""max_depth"": null, ""min_samples_split"": 2, ""min_samples_leaf"": 2}",0.784564,0.735,0.734993,324,1.454
+c1000_d1000,"{""criterion"": ""entropy"", ""splitter"": ""best"", ""max_depth"": null, ""min_samples_split"": 2, ""min_samples_leaf"": 5}",0.809985,0.7925,0.792208,324,16.864
+c1000_d5000,"{""criterion"": ""entropy"", ""splitter"": ""random"", ""max_depth"": 10, ""min_samples_split"": 5, ""min_samples_leaf"": 2}",0.844559,0.8597,0.859515,324,113.804
+c1500_d100,"{""criterion"": ""entropy"", ""splitter"": ""random"", ""max_depth"": 5, ""min_samples_split"": 10, ""min_samples_leaf"": 1}",0.879988,0.865,0.864916,324,1.294
+c1500_d1000,"{""criterion"": ""entropy"", ""splitter"": ""random"", ""max_depth"": null, ""min_samples_split"": 2, ""min_samples_leaf"": 5}",0.917485,0.9185,0.918408,324,14.488
+c1500_d5000,"{""criterion"": ""entropy"", ""splitter"": ""random"", ""max_depth"": 10, ""min_samples_split"": 2, ""min_samples_leaf"": 2}",0.949798,0.9557,0.955697,324,97.431
+c1800_d100,"{""criterion"": ""gini"", ""splitter"": ""best"", ""max_depth"": null, ""min_samples_split"": 2, ""min_samples_leaf"": 5}",0.979998,0.94,0.939994,324,1.358
+c1800_d1000,"{""criterion"": ""entropy"", ""splitter"": ""best"", ""max_depth"": null, ""min_samples_split"": 2, ""min_samples_leaf"": 2}",0.971,0.978,0.977999,324,12.47
+c1800_d5000,"{""criterion"": ""entropy"", ""splitter"": ""random"", ""max_depth"": 10, ""min_samples_split"": 2, ""min_samples_leaf"": 5}",0.9853,0.9872,0.9872,324,118.737
+c300_d100,"{""criterion"": ""entropy"", ""splitter"": ""best"", ""max_depth"": null, ""min_samples_split"": 10, ""min_samples_leaf"": 2}",0.669967,0.685,0.684992,324,1.67
+c300_d1000,"{""criterion"": ""gini"", ""splitter"": ""best"", ""max_depth"": 5, ""min_samples_split"": 2, ""min_samples_leaf"": 1}",0.643658,0.6725,0.667088,324,20.238
+c300_d5000,"{""criterion"": ""gini"", ""splitter"": ""best"", ""max_depth"": 10, ""min_samples_split"": 2, ""min_samples_leaf"": 5}",0.740187,0.7821,0.781783,324,123.673
+c500_d100,"{""criterion"": ""entropy"", ""splitter"": ""random"", ""max_depth"": null, ""min_samples_split"": 5, ""min_samples_leaf"": 1}",0.66479,0.66,0.659694,324,1.733
+c500_d1000,"{""criterion"": ""entropy"", ""splitter"": ""random"", ""max_depth"": null, ""min_samples_split"": 2, ""min_samples_leaf"": 5}",0.695997,0.6785,0.678412,324,19.049
+c500_d5000,"{""criterion"": ""entropy"", ""splitter"": ""best"", ""max_depth"": 10, ""min_samples_split"": 2, ""min_samples_leaf"": 2}",0.758504,0.7881,0.787605,324,125.823
